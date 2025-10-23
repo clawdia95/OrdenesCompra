@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|c:\\users\\claud\\source\\repos\\ordenescompras\\ordenescompras\\extensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|solutionrelative:ordenescompras\\extensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|c:\\users\\claud\\source\\repos\\ordenescompras\\ordenescompras\\views\\ordendecompra\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|solutionrelative:ordenescompras\\views\\ordendecompra\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|c:\\users\\claud\\source\\repos\\ordenescompras\\ordenescompras\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|solutionrelative:ordenescompras\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|c:\\users\\claud\\source\\repos\\ordenescompras\\ordenescompras\\models\\ordendecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|solutionrelative:ordenescompras\\models\\ordendecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|c:\\users\\claud\\source\\repos\\ordenescompras\\ordenescompras\\wwwroot\\js\\ordenes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|solutionrelative:ordenescompras\\wwwroot\\js\\ordenes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|c:\\users\\claud\\source\\repos\\ordenescompras\\ordenescompras\\wwwroot\\css\\ordenes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|solutionrelative:ordenescompras\\wwwroot\\css\\ordenes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|c:\\users\\claud\\source\\repos\\ordenescompras\\ordenescompras\\views\\ordendecompra\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|solutionrelative:ordenescompras\\views\\ordendecompra\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|c:\\users\\claud\\source\\repos\\ordenescompras\\ordenescompras\\views\\ordendecompra\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|solutionrelative:ordenescompras\\views\\ordendecompra\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|c:\\users\\claud\\source\\repos\\ordenescompras\\ordenescompras\\controllers\\ordendecompracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FFF15E3-CD20-4E4F-8E7B-CEF2294B9D0A}|OrdenesCompras\\OrdenesCompras.csproj|solutionrelative:ordenescompras\\controllers\\ordendecompracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ordenes.js",
+              "DocumentMoniker": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\wwwroot\\js\\ordenes.js",
+              "RelativeDocumentMoniker": "OrdenesCompras\\wwwroot\\js\\ordenes.js",
+              "ToolTip": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\wwwroot\\js\\ordenes.js",
+              "RelativeToolTip": "OrdenesCompras\\wwwroot\\js\\ordenes.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-23T05:25:21.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ordenes.css",
+              "DocumentMoniker": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\wwwroot\\css\\ordenes.css",
+              "RelativeDocumentMoniker": "OrdenesCompras\\wwwroot\\css\\ordenes.css",
+              "ToolTip": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\wwwroot\\css\\ordenes.css",
+              "RelativeToolTip": "OrdenesCompras\\wwwroot\\css\\ordenes.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-23T04:57:35.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrdenDeCompraController.cs",
+              "DocumentMoniker": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Controllers\\OrdenDeCompraController.cs",
+              "RelativeDocumentMoniker": "OrdenesCompras\\Controllers\\OrdenDeCompraController.cs",
+              "ToolTip": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Controllers\\OrdenDeCompraController.cs",
+              "RelativeToolTip": "OrdenesCompras\\Controllers\\OrdenDeCompraController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:28:18.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Extensions\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "OrdenesCompras\\Extensions\\SessionExtensions.cs",
+              "ToolTip": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Extensions\\SessionExtensions.cs",
+              "RelativeToolTip": "OrdenesCompras\\Extensions\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:19:49.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Program.cs",
+              "RelativeDocumentMoniker": "OrdenesCompras\\Program.cs",
+              "ToolTip": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Program.cs",
+              "RelativeToolTip": "OrdenesCompras\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:19:20.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdenDeCompra.cs",
+              "DocumentMoniker": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Models\\OrdenDeCompra.cs",
+              "RelativeDocumentMoniker": "OrdenesCompras\\Models\\OrdenDeCompra.cs",
+              "ToolTip": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Models\\OrdenDeCompra.cs",
+              "RelativeToolTip": "OrdenesCompras\\Models\\OrdenDeCompra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:40:12.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Views\\OrdenDeCompra\\Index.cshtml",
+              "RelativeDocumentMoniker": "OrdenesCompras\\Views\\OrdenDeCompra\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Views\\OrdenDeCompra\\Index.cshtml",
+              "RelativeToolTip": "OrdenesCompras\\Views\\OrdenDeCompra\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T04:56:16.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Views\\OrdenDeCompra\\Edit.cshtml",
+              "RelativeDocumentMoniker": "OrdenesCompras\\Views\\OrdenDeCompra\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Views\\OrdenDeCompra\\Edit.cshtml",
+              "RelativeToolTip": "OrdenesCompras\\Views\\OrdenDeCompra\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T04:45:28.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Views\\OrdenDeCompra\\Create.cshtml",
+              "RelativeDocumentMoniker": "OrdenesCompras\\Views\\OrdenDeCompra\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Claud\\source\\repos\\OrdenesCompras\\OrdenesCompras\\Views\\OrdenDeCompra\\Create.cshtml",
+              "RelativeToolTip": "OrdenesCompras\\Views\\OrdenDeCompra\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T04:43:53.119Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
